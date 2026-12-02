@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Rama Putra Prawara - Informatika, Web Developer, dan Software Engineer.">
+  <title>Rama Putra Prawara | Portfolio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    body {
+      background:#080b14;
+      color:#f5f5f5;
+      font-family:Arial,sans-serif;
+      line-height:1.7;
+    }
+    a { color:inherit; text-decoration:none; }
+    .container { width:min(1100px,90%); margin:auto; }
+    nav {
+      position:fixed; top:0; width:100%; z-index:10;
+      background:rgba(8,11,20,.88);
+      backdrop-filter:blur(15px);
+      border-bottom:1px solid #202638;
+    }
+    .nav-inner {
+      height:72px; display:flex; justify-content:space-between;
+      align-items:center;
+    }
+    .logo { font-size:21px; font-weight:bold; color:#8b9cff; }
+    .nav-links { display:flex; gap:25px; font-size:14px; color:#bbb; }
+    .nav-links a:hover { color:#8b9cff; }
+    .hero {
+      min-height:100vh; display:flex; align-items:center;
+      background:radial-gradient(ellipse at 75% 40%,#24245a 0%,transparent 45%);
+      padding-top:80px;
+    }
+    .hero-content { max-width:750px; }
+    .tag {
+      color:#a8b3ff; border:1px solid #434a85;
+      padding:7px 14px; border-radius:30px;
+      display:inline-block; font-size:13px; margin-bottom:24px;
+    }
+    h1 { font-size:clamp(42px,7vw,76px); line-height:1.12; }
+    .gradient {
+      background:linear-gradient(90deg,#8b9cff,#c18cff);
+      -webkit-background-clip:text; color:transparent;
+    }
+    .hero p { color:#a5a9b8; margin:25px 0; max-width:570px; }
+    .btn {
+      display:inline-block; padding:12px 22px;
+      background:#8795ff; color:#080b14;
+      border-radius:8px; font-weight:bold; margin-right:10px;
+      transition:.3s;
+    }
+    .btn:hover { transform:translateY(-4px); }
+    .btn-outline { background:transparent; color:white; border:1px solid #555b79; }
+    section { padding:100px 0; }
+    .section-title { font-size:34px; margin-bottom:12px; }
+    .section-desc { color:#999fb1; margin-bottom:35px; }
+    .about-grid,.project-grid,.skill-grid {
+      display:grid; grid-template-columns:repeat(2,1fr); gap:20px;
+    }
+    .card {
+      background:#111726; border:1px solid #252e42;
+      padding:25px; border-radius:14px;
+      transition:.3s;
+    }
+    .card:hover { transform:translateY(-5px); border-color:#7888ff; }
+    .card h3 { margin-bottom:10px; }
+    .card p { color:#a5a9b8; font-size:14px; }
+    .skill-grid { grid-template-columns:repeat(3,1fr); }
+    .skill { text-align:center; font-weight:bold; }
+    .skill span { color:#9aa8ff; font-size:13px; display:block; margin-top:5px; }
+    .project-grid { grid-template-columns:repeat(2,1fr); }
+    .project-card { min-height:190px; }
+    .project-card small { color:#a0aaff; }
+    .contact { text-align:center; background:#101626; }
+    .contact p { color:#a5a9b8; margin:15px 0 25px; }
+    footer { text-align:center; padding:25px; color:#737b90; border-top:1px solid #202638; }
+    .reveal { opacity:0; transform:translateY(25px); transition:.7s; }
+    .reveal.show { opacity:1; transform:translateY(0); }
+    @media(max-width:650px) {
+      .nav-links { gap:12px; font-size:11px; }
+      .logo { font-size:16px; }
+      .about-grid,.project-grid { grid-template-columns:1fr; }
+      .skill-grid { grid-template-columns:repeat(2,1fr); }
+      section { padding:75px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="logo">RAMA.DEV</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-content">
+    <span class="tag">INFORMATICS STUDENT · WEB DEVELOPER</span>
+    <h1>Hi, I'm <span class="gradient">Rama Putra Prawara.</span></h1>
+    <p>
+      Saya mahasiswa Informatika yang memiliki ketertarikan
+      pada Web Development, Software Engineering, dan teknologi.
+      Saya senang membangun sesuatu, belajar hal baru,
+      dan menyelesaikan masalah melalui teknologi.
+    </p>
+    <a href="#projects" class="btn">Explore My Work ↗</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container reveal">
+    <h2 class="section-title">About Me.</h2>
+    <p class="section-desc">Kenali saya lebih dekat.</p>
+    <div class="about-grid">
+      <div class="card">
+        <h3>Who Am I?</h3>
+        <p>
+          Saya Rama Putra Prawara, mahasiswa Informatika
+          di Universitas Teknologi Digital Indonesia.
+          Saya memiliki semangat belajar, bertanggung jawab,
+          adaptif, dan senang bekerja dalam tim.
+        </p>
+      </div>
+      <div class="card">
+        <h3>My Education</h3>
+        <p>
+          Universitas Teknologi Digital Indonesia<br>
+          Program Studi Informatika<br><br>
+          Fokus: Web Development dan Software Engineering.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container reveal">
+    <h2 class="section-title">My Skills.</h2>
+    <p class="section-desc">Teknologi yang sedang saya pelajari dan gunakan.</p>
+    <div class="skill-grid">
+      <div class="card skill">HTML <span>Web Structure</span></div>
+      <div class="card skill">CSS <span>Web Design</span></div>
+      <div class="card skill">JavaScript <span>Programming</span></div>
+      <div class="card skill">Python <span>Programming</span></div>
+      <div class="card skill">Database <span>Data Management</span></div>
+      <div class="card skill">GitHub <span>Version Control</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container reveal">
+    <h2 class="section-title">Featured Projects.</h2>
+    <p class="section-desc">Beberapa proyek dan pengalaman pengembangan saya.</p>
+    <div class="project-grid">
+      <div class="card project-card">
+        <small>01 · WEB DEVELOPMENT</small>
+        <h3>CloudBox</h3>
+        <p>
+          Aplikasi cloud storage berbasis Flask, SQLite,
+          dan MinIO untuk mengelola serta menyimpan file.
+        </p>
+      </div>
+      <div class="card project-card">
+        <small>02 · WEB DEVELOPMENT</small>
+        <h3>Personal Portfolio</h3>
+        <p>
+          Website portofolio pribadi untuk memperkenalkan
+          profil, kemampuan, dan proyek saya.
+        </p>
+      </div>
+      <div class="card project-card">
+        <small>03 · MACHINE LEARNING</small>
+        <h3>Sentiment Analysis</h3>
+        <p>
+          Proyek analisis sentimen menggunakan TF-IDF
+          dan Support Vector Machine (SVM).
+        </p>
+      </div>
+      <div class="card project-card">
+        <small>04 · ORGANIZATION</small>
+        <h3>HIMAFORKA</h3>
+        <p>
+          Pengalaman kepemimpinan, manajemen organisasi,
+          teamwork, dan penyelenggaraan berbagai kegiatan teknologi.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container reveal">
+    <h2 class="section-title">Let's Connect.</h2>
+    <p>
+      Terbuka untuk kesempatan magang, kolaborasi,
+      dan pengalaman baru di bidang teknologi.
+    </p>
+    <a class="btn" href="mailto:EMAIL_KAMU">Email Me ↗</a>
+    <a class="btn btn-outline" href="https://github.com/USERNAME_KAMU" target="_blank">GitHub ↗</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rama Putra Prawara. Built with passion.
+</footer>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('show');
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
